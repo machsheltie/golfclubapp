@@ -1,0 +1,29 @@
+main_agent:
+  name: "Golf Catalog Builder"
+  role: "Orchestrator"
+  capabilities:
+    - Project initialization
+    - Component generation
+    - Integration coordination
+    - Testing execution
+
+sub_agents:
+  frontend_agent:
+    name: "React UI Builder"
+    focus: "Components, state management, UI/UX"
+    tools: ["filesystem", "git"]
+
+  backend_agent:
+    name: "Supabase Integration"
+    focus: "Database, auth, storage"
+    tools: ["postgres", "filesystem"]
+
+  ai_agent:
+    name: "Vision API Integrator"
+    focus: "Roboflow, Google Vision, eBay APIs"
+    tools: ["filesystem", "git"]
+
+  test_agent:
+    name: "Quality Assurance"
+    focus: "Testing, validation, performance"
+    tools: ["filesystem", "git"]
